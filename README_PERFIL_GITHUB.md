@@ -1,0 +1,50 @@
+<!--
+  README de perfil do GitHub — pronto para publicar.
+  Como usar: crie um repositório público chamado exatamente "LuckasSouzahd"
+  (mesmo nome do usuário) e coloque este conteúdo como README.md dele.
+  O GitHub exibe automaticamente no topo do perfil.
+  Nada foi publicado ainda — publicação depende de aprovação.
+-->
+
+# Olá, eu sou o Lucas da Silva Souza 👋
+
+**Desenvolvedor fullstack em formação prática** · Santa Cruz, Rio de Janeiro/RJ
+
+Construo sistemas reais com **TypeScript e React**. Minha base anterior é atendimento/comercial (incluindo gestão de equipe de vendas) e manutenção/telecom em campo — experiência que levo para desenhar software pensando em quem usa e na operação real.
+
+## 🚀 Projeto em destaque
+
+### Portal Contábil — Sistema de Gestão para Escritório de Contabilidade
+Projeto real, em desenvolvimento, com **área do cliente** e **painel administrativo**:
+
+- Login com perfis separados (cliente e equipe)
+- Dashboard de pendências e vencimentos
+- Documentos com upload e visualização de PDF
+- Financeiro, agenda de prazos e notificações
+- Chat cliente ↔ escritório e atendimento via WhatsApp
+- Blog/conteúdo e formulários de captação de leads
+
+**Stack:** TypeScript de ponta a ponta · React com hooks · TanStack React Query · actions tipadas compartilhadas entre cliente e servidor · schema no servidor
+
+> Código-fonte em repositório privado (projeto de cliente). Demonstração com dados fictícios disponível mediante solicitação.
+
+## 🛠️ Outros projetos
+
+| Projeto | O que é |
+|---|---|
+| [Codificador](https://github.com/LuckasSouzahd) | Codificação de mensagens com cifra de César e Base64 |
+| [Projeto de Prática Web](https://github.com/LuckasSouzahd) | Projeto simples de prática de programação |
+| [Portfólio de Dança](https://github.com/LuckasSouzahd) | Página de portfólio ligada à minha trajetória como coreógrafo |
+
+## 📚 Estudos em andamento
+
+- **JavaScript** — aulas e exercícios de fundamentos e lógica
+- **Node** — prática de back-end, complementando React + TypeScript
+
+## 🎯 O que busco
+
+Minha primeira oportunidade profissional como **desenvolvedor fullstack júnior/trainee** (remoto ou Rio de Janeiro), com disponibilidade para início imediato e teste técnico.
+
+---
+
+⭐ Obrigado pela visita! Os repositórios abaixo mostram minha evolução — do estudo de JavaScript ao sistema real em TypeScript e React.
