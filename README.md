@@ -59,3 +59,20 @@ Vitrine pública (sem código-fonte): https://github.com/LuckasSouzahd/portais-s
 - Portal Odonto — https://portal-odonto-blue.vercel.app/
 
 Demonstrações com dados fictícios. Contato WhatsApp: 21 95912-8939.
+
+
+## 🖥️ Vitrines e demonstrações
+
+Demonstrações públicas com dados fictícios (o código-fonte dos sistemas reais permanece privado):
+
+| Vitrine | Demonstração | Repositório |
+|---|---|---|
+| Portal Contábil | [Ver demo](https://luckassouzahd.github.io/portal-contabil-portfolio/) | [portal-contabil-portfolio](https://github.com/LuckasSouzahd/portal-contabil-portfolio) |
+| Portal de Treinamento Fiscal | [Ver demo](https://luckassouzahd.github.io/portal-treinamento-fiscal-vitrine/) | [portal-treinamento-fiscal-vitrine](https://github.com/LuckasSouzahd/portal-treinamento-fiscal-vitrine) |
+| Portal de Treinamento Dev | [Ver demo](https://luckassouzahd.github.io/portal-treinamento-dev-vitrine/) | [portal-treinamento-dev-vitrine](https://github.com/LuckasSouzahd/portal-treinamento-dev-vitrine) |
+| Portal Clínica | [Ver demo](https://portal-clinica-ten.vercel.app/) | [portais-saude-vitrine](https://github.com/LuckasSouzahd/portais-saude-vitrine) |
+| Portal Telemedicina | [Ver demo](https://portal-telemedicina.vercel.app/) | [portais-saude-vitrine](https://github.com/LuckasSouzahd/portais-saude-vitrine) |
+| Portal Odonto | [Ver demo](https://portal-odonto-blue.vercel.app/) | [portais-saude-vitrine](https://github.com/LuckasSouzahd/portais-saude-vitrine) |
+| Agendamento Barbearia | [Ver demo](https://luckassouzahd.github.io/agendamento-barbearia-portfolio/) | [agendamento-barbearia-portfolio](https://github.com/LuckasSouzahd/agendamento-barbearia-portfolio) |
+| Sistema de RH | [Ver demo](https://luckassouzahd.github.io/sistema-rh-portfolio/) | [sistema-rh-portfolio](https://github.com/LuckasSouzahd/sistema-rh-portfolio) |
+| Crônicas de Valdoria OT (jogo/portfólio) | [Ver vitrine](https://luckassouzahd.github.io/cronicas-de-valdoria-portfolio/) | [cronicas-de-valdoria-portfolio](https://github.com/LuckasSouzahd/cronicas-de-valdoria-portfolio) |
