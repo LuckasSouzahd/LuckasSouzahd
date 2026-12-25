@@ -48,3 +48,14 @@ Minha primeira oportunidade profissional como **desenvolvedor fullstack júnior/
 ---
 
 ⭐ Obrigado pela visita! Os repositórios abaixo mostram minha evolução — do estudo de JavaScript ao sistema real em TypeScript e React.
+
+
+## Portais de Saúde
+
+Vitrine pública (sem código-fonte): https://github.com/LuckasSouzahd/portais-saude-vitrine
+
+- Portal Clínica — https://portal-clinica-ten.vercel.app/
+- Portal Telemedicina — https://portal-telemedicina.vercel.app/
+- Portal Odonto — https://portal-odonto-blue.vercel.app/
+
+Demonstrações com dados fictícios. Contato WhatsApp: 21 95912-8939.
